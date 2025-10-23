@@ -1,0 +1,94 @@
+/* Reset basics */
+
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Mono:ital,wght@0,100..700;1,100..700&family=VT323&display=swap');
+
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color:white;
+    background-size: cover;
+    color: #000000;
+    font-family: 'VT323', monospace;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column; 
+    min-height: 100vh;
+    padding: 20px;
+}
+
+
+.invite-container {
+  
+    text-align: center;
+    display: flex;
+    flex-direction: column; 
+    align-items: center;    
+    gap: 15px;              
+}
+
+
+.invite-container h1 {
+    font-family: 'VT323', monospace;
+    font-size: 4em;
+    
+}
+
+
+.invite-container h2 {
+    font-size: 1.2em;
+    font-style: italic;
+    color: #cccccc;
+}
+
+.invite-container p {
+    line-height: 1.5;
+}
+
+
+.code-input {
+    display: flex;
+    flex-direction: column; 
+    align-items: center;
+    width: 100%;
+    gap: 10px; 
+}
+
+.code-input input {
+    padding: 10px 15px;
+    border-radius: 8px;
+    border: none;
+    outline: none;
+    font-size: 1em;
+    width: 60%;
+    max-width: 250px;
+    text-align: center;
+}
+
+.code-input button {
+    padding: 10px 20px;
+    border-radius: 8px;
+    border: none;
+    background-color: #b30000;
+    color: #1e1e1e;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.code-input button:hover {
+    background: linear-gradient(135deg, #bb1313, #8d0808);
+    transform: scale(1.05);
+    box-shadow: 0 6px 12px rgba(0,0,0,0.5);
+}
+
+.invite-container small {
+    font-size: 0.8em;
+    color: #999;
+}
